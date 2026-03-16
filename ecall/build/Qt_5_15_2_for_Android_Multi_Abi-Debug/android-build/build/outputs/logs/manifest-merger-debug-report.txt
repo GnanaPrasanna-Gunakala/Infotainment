@@ -1,0 +1,199 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:1-68:12
+	package
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:2:11-42
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+	android:versionName
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:4:11-36
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:3:11-69
+	android:versionCode
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:5:11-34
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+	android:installLocation
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:6:11-41
+uses-permission#android.permission.CALL_PHONE
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:10:5-68
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:10:22-66
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:11:5-71
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:11:22-69
+uses-permission#android.permission.SEND_SMS
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:12:5-66
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:12:22-64
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:13:5-78
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:13:22-76
+uses-permission#android.permission.INTERNET
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:21:5-67
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:21:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:22:5-81
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:22:22-78
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:23:5-79
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:23:22-76
+supports-screens
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:26:5-29:52
+	android:largeScreens
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:26:23-50
+	android:smallScreens
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:29:23-50
+	android:normalScreens
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:27:23-51
+	android:anyDensity
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:28:23-48
+application
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:31:5-67:19
+	android:extractNativeLibs
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:34:18-50
+	android:label
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:33:18-48
+	android:hardwareAccelerated
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:31:18-52
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:32:18-81
+activity#org.qtproject.qt5.android.bindings.QtActivity
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:37:9-66:20
+	android:screenOrientation
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:40:19-58
+	android:label
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:39:19-49
+	android:launchMode
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:41:19-49
+	android:configChanges
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:37:19-188
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:38:19-79
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:43:13-46:29
+action#android.intent.action.MAIN
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:44:17-68
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:44:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:45:17-76
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:45:27-74
+meta-data#android.app.lib_name
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:48:13-94
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:48:60-92
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:48:24-59
+meta-data#android.app.qt_sources_resource_id
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:49:13-112
+	android:resource
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:49:74-110
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:49:24-73
+meta-data#android.app.repository
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:50:13-87
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:50:62-85
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:50:24-61
+meta-data#android.app.qt_libs_resource_id
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:51:13-106
+	android:resource
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:51:71-104
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:51:24-70
+meta-data#android.app.bundled_libs_resource_id
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:52:13-116
+	android:resource
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:52:76-114
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:52:24-75
+meta-data#android.app.bundle_local_qt_libs
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:53:13-91
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:53:72-89
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:53:24-71
+meta-data#android.app.use_local_qt_libs
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:54:13-88
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:54:69-86
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:54:24-68
+meta-data#android.app.libs_prefix
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:55:13-100
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:55:63-98
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:55:24-62
+meta-data#android.app.load_local_libs_resource_id
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:56:13-122
+	android:resource
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:56:79-120
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:56:24-78
+meta-data#android.app.load_local_jars
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:57:13-85
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:57:67-83
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:57:24-66
+meta-data#android.app.static_init_classes
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:58:13-89
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:58:71-87
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:58:24-70
+meta-data#android.app.ministro_not_found_msg
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:61:13-122
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:61:24-70
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:61:71-120
+meta-data#android.app.ministro_needed_msg
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:62:13-116
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:62:24-67
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:62:68-114
+meta-data#android.app.fatal_error_msg
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:63:13-108
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:63:24-63
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:63:64-106
+meta-data#android.app.unsupported_android_version
+ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:64:13-132
+	android:value
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:64:24-75
+	android:name
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml:64:76-130
+uses-sdk
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		ADDED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml
+		INJECTED from /home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/AndroidManifest.xml

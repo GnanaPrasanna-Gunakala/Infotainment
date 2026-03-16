@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "/home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/build/intermediates/incremental/mergeDebugResources/merged.dir/values/values.xml",
+            "map": [
+                {
+                    "source": "/home/prasanna_g/Qt/5.15.2/android/src/android/java/res/values/strings.xml",
+                    "from": {
+                        "startLines": "5,4,3,6",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "319,197,85,427",
+                        "endColumns": "107,121,111,97",
+                        "endOffsets": "422,314,192,520"
+                    },
+                    "to": {
+                        "startLines": "26,27,28,29",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "1186,1294,1416,1528",
+                        "endColumns": "107,121,111,97",
+                        "endOffsets": "1289,1411,1523,1621"
+                    }
+                },
+                {
+                    "source": "/home/prasanna_g/Desktop/ecall okt working/ecall/build/Qt_5_15_2_for_Android_Multi_Abi-Debug/android-build/res/values/libs.xml",
+                    "from": {
+                        "startLines": "9,29,13,2",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "292,1131,347,55",
+                        "endLines": "11,31,27,4",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "341,1304,1125,166"
+                    },
+                    "to": {
+                        "startLines": "2,5,8,23",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,109,287,1070",
+                        "endLines": "4,7,22,25",
+                        "endColumns": "12,12,12,12",
+                        "endOffsets": "104,282,1065,1181"
+                    }
+                }
+            ]
+        }
+    ]
+}
